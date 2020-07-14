@@ -1,2 +1,1 @@
-# 创建实例
-# API方法介绍
+1. [创建交易所实例](https://github.com/nntaoli-project/goex/wiki/创建交易所实例)
