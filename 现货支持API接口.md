@@ -1,7 +1,10 @@
 ## 公共接口，无需授权
 * GetExchangeName() 获取交易所名字，一般是个主域名 
 * GetTicker(currency CurrencyPair) (*Ticker, error) 获取Ticker信息
-* GetDepth(size int, currency CurrencyPair) (*Depth, error) 获取深度信息
+* GetDepth(size int, currency CurrencyPair) (*Depth, error) 获取市场深度信息
+ > 特别提醒：
+ > 1. ask 逆序，价格从高到低，取卖一应该是: AskList[len(AskList)-1)
+ > 2. bid 逆序，价格从高到低，取买一应该是: BidList[0]
 * GetKlineRecords(currency CurrencyPair, period , size, since int) ([]Kline, error) 获取K线数据
 * GetTrades(currencyPair CurrencyPair, since int64) ([]Trade, error) 获取交易所交易记录
 
